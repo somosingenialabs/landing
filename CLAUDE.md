@@ -66,7 +66,7 @@ El kit de marketing (posteos, mails, plan de contenidos, casos) se trabaja en un
 
 ## Pendientes conocidos
 
-- Videos de las tres demos (`videoSrc` vacío: el modal muestra "Estamos terminando de grabar esta demo").
+- Videos de las demos: hoy son animaciones con datos de ejemplo (fuente HyperFrames en `Ingenia\Videos Demo`, fuera del repo). Reemplazarlas por grabaciones del software real cuando las haya.
 - Nombres, fotos y LinkedIn de los fundadores en la sección de equipo.
 - Casos o testimonios con resultados reales.
 - Número de WhatsApp para un botón de contacto.

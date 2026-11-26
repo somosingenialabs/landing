@@ -107,8 +107,8 @@ window.SITE_CONTENT = {
       benefit: "Registro inmediato de requerimientos, cotizaciones automatizadas y seguimiento comercial sin retrasos humanos.",
       points: ["Cotizador conectado a costos y stock", "Seguimiento de oportunidades por etapa", "Alertas de pedidos sin respuesta"],
       videoSlot: "VIDEO_DEMO_01_CRM",
-      videoSrc: "",
-      duration: "02:40"
+      videoSrc: "/videos/demo-crm.mp4",
+      duration: "00:36"
     },
     {
       id: "demo-ops",
@@ -118,8 +118,8 @@ window.SITE_CONTENT = {
       benefit: "Sincronización en tiempo real de inventarios, despachos y facturación para erradicar la duplicación de datos.",
       points: ["Stock y despachos en un único registro", "Facturación disparada desde el remito", "Reportes de stock sin planillas"],
       videoSlot: "VIDEO_DEMO_02_OPERACIONES",
-      videoSrc: "",
-      duration: "03:15"
+      videoSrc: "/videos/demo-operaciones.mp4",
+      duration: "00:33"
     },
     {
       id: "demo-ai",
@@ -129,8 +129,8 @@ window.SITE_CONTENT = {
       benefit: "Agentes virtuales entrenados con manuales y reglas de tu negocio que filtran consultas y derivan casos calificados.",
       points: ["Respuestas basadas en tus manuales", "Derivación de casos calificados", "Disponible por WhatsApp y web"],
       videoSlot: "VIDEO_DEMO_03_IA",
-      videoSrc: "",
-      duration: "02:05"
+      videoSrc: "/videos/demo-asistente-ia.mp4",
+      duration: "00:33"
     }
   ],
 
